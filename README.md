@@ -2,15 +2,15 @@
 
 ![GitHub stars](https://img.shields.io/github/stars/shali10/HelloDaily?style=flat-square)
 ![GitHub license](https://img.shields.io/github/license/shali10/HelloDaily?style=flat-square)
-![Periodicals](https://img.shields.io/badge/期数-077-blue?style=flat-square)
+![Periodicals](https://img.shields.io/badge/期数-078-blue?style=flat-square)
 
 > 每周一三五自动更新，精选 GitHub 上不同领域的开源项目。
 
 ## 最新一期
 
-📅 **[《HelloDaily》第 077 期](content/HelloDaily077.md)** · 2026-12-11
+📅 **[《HelloDaily》第 078 期](content/HelloDaily078.md)** · 2026-12-14
 
-本期涵盖：🎯 有趣项目 · 💻 命令行神器 · 🔧 数据处理 · 🛠 开发工具 · 🎨 视觉创意 · 🌐 Web 前端 等
+本期涵盖：🔧 数据处理 · 📱 桌面/移动 · 🛠 开发工具 · 🎮 游戏娱乐 · 💻 命令行神器 等
 ## 往期
 
 | :card_index: | :jack_o_lantern: | :beer: | :fish_cake: | :octocat: |
@@ -30,7 +30,7 @@
 | [第 061 期](content/HelloDaily061.md) | [第 062 期](content/HelloDaily062.md) | [第 063 期](content/HelloDaily063.md) | [第 064 期](content/HelloDaily064.md) | [第 065 期](content/HelloDaily065.md) |
 | [第 066 期](content/HelloDaily066.md) | [第 067 期](content/HelloDaily067.md) | [第 068 期](content/HelloDaily068.md) | [第 069 期](content/HelloDaily069.md) | [第 070 期](content/HelloDaily070.md) |
 | [第 071 期](content/HelloDaily071.md) | [第 072 期](content/HelloDaily072.md) | [第 073 期](content/HelloDaily073.md) | [第 074 期](content/HelloDaily074.md) | [第 075 期](content/HelloDaily075.md) |
-| [第 076 期](content/HelloDaily076.md) | [第 077 期](content/HelloDaily077.md) |  |  |  |
+| [第 076 期](content/HelloDaily076.md) | [第 077 期](content/HelloDaily077.md) | [第 078 期](content/HelloDaily078.md) |  |  |
 
 ## 关于
 
